@@ -1,5 +1,5 @@
 # portfolio
-Pragya Lodhi is a Computer Science and Engineering undergraduate at Vellore Institute of Technology (VIT) Bhopal University (Class of 2029), holding an 8.26 GPA. Focused on web development, artificial intelligence, machine learning, and cybersecurity, she builds practical software solutions designed to solve real-world problems.
+Pragya Lodhi is a Computer Science and Engineering undergraduate at Vellore Institute of Technology (VIT) Bhopal University (Class of 2029). Focused on web development, artificial intelligence, machine learning, and cybersecurity, she builds practical software solutions designed to solve real-world problems.
 Pragya Lodhi — Developer Portfolio
 
 An interactive, dark-mode personal developer portfolio built for Pragya Lodhi, a Computer Science and Engineering undergraduate at Vellore Institute of Technology (VIT) Bhopal University, showcasing her projects, technical skills, open-source contributions, and achievements.
@@ -14,7 +14,7 @@ Filterable Project Showcase: Categorized projects (All, AI & ML, Cybersecurity, 
 
 Experience Timeline: Self-drawing vertical timeline detailing open-source contributions (GSSoC) and security prototype development.
 
-Animated Metrics & Progress: Scroll-triggered counters (8.26 GPA, 4+ Core Projects, 4+ Hackathons, GSSoC '25), top gradient scroll progress bar, and a floating back-to-top button.
+Animated Metrics & Progress: Scroll-triggered counters ( 4+ Core Projects, 4+ Hackathons, GSSoC '25), top gradient scroll progress bar, and a floating back-to-top button.
 
 Quick Contact Actions: One-click email and phone copy-to-clipboard buttons, an interactive contact form, and direct mailto: integration.
 
